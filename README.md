@@ -26,8 +26,8 @@ citation graph. There is nothing to build or run locally; the server is remote.
 - `retraction_listing`: whether the Retraction Watch database lists a DOI as retracted, from the dated
   export CiteStamp joins weekly. Not listed means not in that export; it does not check the publisher record.
   When a DOI is listed, it also pages the citing works the listing carries, one row per DOI, each with its
-  date in the OpenCitations record and which side of the notice that date falls on (`limit`, default 20,
-  max 1000, 0 for the counts alone; `offset`)
+  date in the OpenCitations record where it has a usable one and which side of the notice that date falls
+  on, or undetermined (`limit`, default 20, max 1000, 0 for the counts alone; `offset`)
 - `check_reference`: whether a reference resolves to a real work, before an answer cites it. Give a DOI,
   an arXiv id, a PubMed ID or the reference as written. It reads Crossref, DataCite and doi.org (which
   answers for every DOI agency), and PubMed for a PubMed ID given without a DOI, and says found, confirm
