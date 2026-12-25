@@ -14,7 +14,7 @@ citation graph. There is nothing to build or run locally; the server is remote.
 |---|---|
 | Endpoint | `https://mcp.citestamp.com/mcp` |
 | Transport | streamable-http |
-| Protocol | `2025-06-18` |
+| Protocol | `2026-07-28`, and the `initialize` handshake (`2025-06-18`) for older clients |
 | Auth | None. Anonymous at 10 requests/min per IP. A Pro token raises that to 600/min, up to 20,000 a day |
 | Data | CC0 citation graph; human-signed and machine-inferred claims kept strictly apart |
 

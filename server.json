@@ -3,7 +3,20 @@
   "name": "com.citestamp/citestamp",
   "title": "CiteStamp",
   "description": "Check that a reference resolves; see what supports, refutes or cites a paper. CC0 graph, read-only.",
-  "version": "1.4.0",
+  "version": "1.5.0",
+  "websiteUrl": "https://citestamp.com/for-ai",
+  "icons": [
+    {
+      "src": "https://citestamp.com/assets/apple-touch-icon.png",
+      "mimeType": "image/png",
+      "sizes": ["180x180"]
+    },
+    {
+      "src": "https://citestamp.com/assets/favicon-32.png",
+      "mimeType": "image/png",
+      "sizes": ["32x32"]
+    }
+  ],
   "repository": {
     "url": "https://github.com/citestamp/mcp",
     "source": "github"
